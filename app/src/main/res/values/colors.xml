@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Couleurs principales -->
+    <color name="vert_foret">#174B3A</color>
+    <color name="beige_naturel">#F4EBDD</color>
+    <color name="ocre">#C87945</color>
+    <!-- Couleurs complémentaires -->
+    <color name="blanc">#FFFFFF</color>
+    <color name="noir">#000000</color>
+    <color name="gris">#777777</color>
+    <color name="gris_clair">#E8E5DF</color>
+</resources>
