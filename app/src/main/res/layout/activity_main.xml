@@ -9,7 +9,7 @@
     android:background="@color/beige_naturel"
     tools:context=".MainActivity">
 
-    <!-- En tete-->
+    <!-- En tete -->
     <LinearLayout
         android:id="@+id/header"
         android:layout_width="match_parent"
@@ -36,7 +36,8 @@
             android:textSize="14sp" />
 
     </LinearLayout>
-    <!-- Message de bienvenue-->
+
+    <!-- Message de bienvenue -->
     <LinearLayout
         android:id="@+id/section_bienvenue"
         android:layout_width="match_parent"
@@ -62,7 +63,8 @@
             android:textSize="15sp" />
 
     </LinearLayout>
-    <!-- section "A decouvrir-->
+
+    <!-- Section "A decouvrir" -->
     <LinearLayout
         android:id="@+id/section_decouverte"
         android:layout_width="match_parent"
@@ -90,7 +92,8 @@
             android:textSize="14sp" />
 
     </LinearLayout>
-    <!-- Le bouton pour explorer les sites-->
+
+    <!-- Bouton pour explorer les sites -->
     <Button
         android:id="@+id/btn_explorer"
         android:layout_width="match_parent"
@@ -105,53 +108,14 @@
         android:backgroundTint="@color/vert_foret"
         app:layout_constraintTop_toBottomOf="@id/section_decouverte" />
 
-    <!-- barre de navigation inferieur-->
-    <LinearLayout
+    <!-- Barre de navigation inférieure partagée -->
+    <include
         android:id="@+id/navigation_bas"
-        android:layout_width="match_parent"
+        layout="@layout/view_button_navigation"
+        android:layout_width="0dp"
         android:layout_height="65dp"
-        android:orientation="horizontal"
-        android:background="@color/vert_foret"
-        android:gravity="center"
-        app:layout_constraintBottom_toBottomOf="parent">
-
-        <TextView
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:gravity="center"
-            android:text="Accueil"
-            android:textColor="@color/blanc"
-            android:textStyle="bold"
-            android:textSize="13sp" />
-
-        <TextView
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:gravity="center"
-            android:text="Explorer"
-            android:textColor="@color/beige_naturel"
-            android:textSize="13sp" />
-
-        <TextView
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:gravity="center"
-            android:text="Favoris"
-            android:textColor="@color/beige_naturel"
-            android:textSize="13sp" />
-
-        <TextView
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:gravity="center"
-            android:text="À propos"
-            android:textColor="@color/beige_naturel"
-            android:textSize="13sp" />
-
-    </LinearLayout>
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
