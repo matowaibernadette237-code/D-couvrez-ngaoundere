@@ -34,6 +34,14 @@
             android:text="Découvrez les merveilles de Ngaoundéré"
             android:textColor="@color/beige_naturel"
             android:textSize="14sp" />
+        <Button
+            android:id="@+id/btnAPropos"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="À propos"
+            android:textColor="@color/vert_foret"
+            app:backgroundTint="@color/blanc" />
 
     </LinearLayout>
     <!-- Message de bienvenue-->

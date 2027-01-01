@@ -16,6 +16,9 @@ public class MainActivity extends AppCompatActivity {
         WindowCompat.enableEdgeToEdge(getWindow());
         setContentView(R.layout.activity_main);
         SiteData.initialiser(this);
+        findViewById(R.id.btnAPropos).setOnClickListener(view ->
+                startActivity(new android.content.Intent(this,
+                        com.ngaounderetour.app.activities.AProposActivity.class)));
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
