@@ -1,4 +1,21 @@
 package com.ngaounderetour.app.activities;
 
-public class RechercheActivity {
+import android.content.Intent;
+import android.os.Bundle;
+import androidx.appcompat.app.AppCompatActivity;
+import com.ngaounderetour.app.R;
+
+public class RechercheActivity extends AppCompatActivity {
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_recherche);
+    }
+
+    private void ouvrirDetailsSite(int siteId) {
+        Intent intent = new Intent(this, DetailsSiteActivity.class);
+        intent.putExtra("site_id", siteId);
+        startActivity(intent);
+    }
 }
