@@ -1,6 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Mes favoris (appui long pour retirer)"
+        android:textSize="20sp" />
+
+    <TextView
+        android:id="@+id/txtAucunFavori"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Aucun favori pour le moment." />
+
+    <ListView
+        android:id="@+id/listeFavoris"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+</LinearLayout>
